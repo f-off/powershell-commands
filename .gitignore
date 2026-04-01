@@ -1,0 +1,6 @@
+# PowerShell Commands Library
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
